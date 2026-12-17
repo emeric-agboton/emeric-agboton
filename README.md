@@ -57,6 +57,7 @@ La documentation détaillée de mes réalisations sera progressivement publiée 
 
 ## 📫 Me retrouver
 
+- Contact professionnel : [emeric.agboton@outlook.fr](mailto:emeric.agboton@outlook.fr)
 - LinkedIn et Credly : liens disponibles sur mon profil GitHub
 - Localisation : Reims / Île-de-France
 - Ouvert aux opportunités professionnelles
